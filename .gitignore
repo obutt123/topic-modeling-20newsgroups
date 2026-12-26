@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+20newsgroups/
+scikit_learn_data/
